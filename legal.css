@@ -1,0 +1,74 @@
+:root {
+  --bg: #f7efea;
+  --ink: #221a17;
+  --muted: #55433d;
+  --card: #fff8f6;
+  --line: #dbd1c9;
+  --accent: #7c3319;
+  --accent-soft: #f3e5df;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 22px 64px;
+}
+
+.brand {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: var(--accent);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  margin: 10px 0 8px;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 32px 0 10px;
+}
+
+p, li { font-size: 17px; }
+
+.meta {
+  color: var(--muted);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px 20px;
+  margin-top: 22px;
+}
+
+a { color: var(--accent); }
+
+footer {
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+footer a { margin-right: 16px; }
+
+ul { padding-left: 1.2em; }
